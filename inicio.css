@@ -1,0 +1,416 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.45)), url("img/fondo.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login {
+    width: 600px;
+    padding: 35px 60px;
+    text-align: center;
+    color: white;
+    background: rgba(15, 15, 15, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.60);
+}
+
+.logo {
+    font-size: 60px;
+    color: #e9b63f;
+    margin-bottom: 5px;
+}
+
+h1 {
+    font-size: 45px;
+    letter-spacing: 3px;
+    text-shadow: 0 3px 5px black;
+}
+
+.linea {
+    width: 330px;
+    height: 2px;
+    margin: 10px auto 20px;
+    background: linear-gradient(to right, transparent, #e9b63f, transparent);
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.perfiles {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.perfil {
+    width: 50%;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    cursor: pointer;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.perfil:hover {
+    border-color: #e9b63f;
+    transform: translateY(-2px);
+}
+
+.perfil.activo {
+    border: 2px solid #e9b63f;
+    color: #e9b63f;
+    box-shadow: 0 5px 15px rgba(233, 182, 63, 0.25);
+}
+
+.perfil i {
+    font-size: 24px;
+}
+
+#descripcion {
+    line-height: 1.6;
+    font-size: 17px;
+    margin: 20px 10px 25px;
+    color: #eeeeee;
+}
+
+.input-box {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #777;
+    border-radius: 12px;
+    margin-bottom: 17px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    transition: 0.3s;
+    background: rgba(0, 0, 0, 0.20);
+}
+
+.input-box:focus-within {
+    border-color: #e9b63f;
+    box-shadow: 0 0 8px rgba(233, 182, 63, 0.35);
+}
+
+.input-box i {
+    color: #e9b63f;
+    font-size: 20px;
+    margin-right: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 17px;
+}
+
+.input-box input::placeholder {
+    color: #bbbbbb;
+}
+
+.input-box .ojo {
+    color: #cccccc;
+    cursor: pointer;
+    margin: 0;
+}
+
+.olvidaste {
+    display: block;
+    color: #e9b63f;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 25px 0;
+}
+
+.olvidaste:hover {
+    text-decoration: underline;
+}
+
+.botones {
+    display: flex;
+    gap: 15px;
+}
+
+.botones button {
+    width: 50%;
+    height: 60px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login {
+    border: none;
+    background: linear-gradient(135deg, #ffd66b, #d99d1d);
+    color: #111;
+    box-shadow: 0 8px 20px rgba(233, 182, 63, 0.30);
+    margin: 0 auto;
+}
+
+.btn-login:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(233, 182, 63, 0.45);
+}
+
+.btn-registro {
+    background: transparent;
+    color: white;
+    border: 2px solid #e9b63f;
+    display: none;
+}
+
+.btn-registro:hover {
+    background: #e9b63f;
+    color: black;
+    transform: translateY(-3px);
+}
+
+@media (min-width: 769px) and (max-width: 1600px) {
+    .login {
+        width: 460px;
+        padding: 18px 35px;
+        border-radius: 24px;
+    }
+
+    .logo {
+        font-size: 38px;
+        margin-bottom: 2px;
+    }
+
+    h1 {
+        font-size: 31px;
+        letter-spacing: 2px;
+    }
+
+    .linea {
+        width: 240px;
+        margin: 6px auto 12px;
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .perfiles {
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .perfil {
+        padding: 10px;
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .perfil i {
+        font-size: 19px;
+    }
+
+    #descripcion {
+        font-size: 13px;
+        line-height: 1.4;
+        margin: 12px 5px 14px;
+    }
+
+    .input-box {
+        height: 46px;
+        margin-bottom: 10px;
+        padding: 0 15px;
+    }
+
+    .input-box i {
+        font-size: 17px;
+        margin-right: 12px;
+    }
+
+    .input-box input {
+        font-size: 14px;
+    }
+
+    .olvidaste {
+        font-size: 13px;
+        margin: 12px 0;
+    }
+
+    .botones button {
+        height: 46px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .login {
+        width: 90%;
+        padding: 30px 35px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .linea {
+        width: 250px;
+    }
+
+    .perfiles {
+        gap: 10px;
+    }
+
+    .perfil {
+        font-size: 17px;
+        padding: 15px;
+    }
+
+    #descripcion {
+        font-size: 16px;
+    }
+
+    .input-box {
+        height: 55px;
+    }
+
+    .botones button {
+        height: 55px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .login {
+        width: 100%;
+        margin-top: 20px;
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+
+    .logo {
+        font-size: 45px;
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .linea {
+        width: 180px;
+    }
+
+    .perfiles {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .perfil {
+        width: 100%;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    #descripcion {
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 15px 0 20px;
+    }
+
+    .input-box {
+        height: 52px;
+        padding: 0 15px;
+    }
+
+    .input-box input {
+        font-size: 15px;
+    }
+
+    .input-box i {
+        font-size: 18px;
+    }
+
+    .olvidaste {
+        font-size: 14px;
+        margin: 20px 0;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .botones button {
+        width: 100%;
+        height: 52px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 350px) {
+    .login {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .logo {
+        font-size: 38px;
+    }
+
+    #descripcion {
+        font-size: 13px;
+    }
+
+    .perfil {
+        font-size: 14px;
+    }
+
+    .input-box input {
+        font-size: 14px;
+    }
+}
