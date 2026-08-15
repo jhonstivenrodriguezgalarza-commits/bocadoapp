@@ -22,5 +22,5 @@ El objetivo de este proyecto fue practicar la creación y conexión de diferente
 
 ## Autor
 
-**Jairo Alexis Ortiz Calderon**  
+**stiven rodriguez**  
 Aprendiz SENA - Análisis y Desarrollo de Software
